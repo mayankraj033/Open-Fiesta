@@ -66,7 +66,7 @@ export default function OpenFiestaChat() {
   const [editingMessage, setEditingMessage] = useState<string>('')
   const [apiKeys] = useLocalStorage<ApiKeys>('ai-fiesta:api-keys', {})
   const [customModels] = useCustomModels()
-  const [selectedHomeModelId, setSelectedHomeModelId] = useLocalStorage<string>('ai-fiesta:selected-home-model', 'open-evil')
+  const [selectedHomeModelId, setSelectedHomeModelId] = useLocalStorage<string>('ai-fiesta:selected-home-model', 'open-gemini')
   // First-visit modal
   const [firstVisitSeen, setFirstVisitSeen] = useLocalStorage<boolean>('ai-fiesta:first-visit-seen', false)
   const [showFirstVisit, setShowFirstVisit] = useState<boolean>(() => !firstVisitSeen)

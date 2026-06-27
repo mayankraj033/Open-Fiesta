@@ -284,9 +284,9 @@ export function createChatActions({
                       usedKeyType: (res as any)?.usedKeyType,
                       tokens: (res as any)?.tokens,
                     };
-                    addMessageDb({ userId, chatId: thread.id, message: finalMsg }).catch(e => 
-                      console.error('Failed to save open-provider assistant message to DB:', e)
-                    );
+                   // addMessageDb({ userId, chatId: thread.id, message: finalMsg }).catch(e => 
+                     // console.error('Failed to save open-provider assistant message to DB:', e)
+                   // );
                   }
                 }
               };

@@ -3,6 +3,31 @@ import { AiModel } from './types';
 // Base catalog; user can toggle/select up to 5
 export const MODEL_CATALOG: AiModel[] = [
   {
+    id: 'ollama-llama32',
+    label: 'Local Llama 3.2',
+    provider: 'ollama',
+    model: 'llama3.2:latest',
+    free: true,
+    good: true,
+    category: 'text',
+  },
+{
+  id: 'ollama-llama32-creative',
+  label: 'GPT-4 Turbo',
+  provider: 'ollama',
+  model: 'llama3.2:latest',
+  free: true,
+  category: 'text',
+},
+{
+  id: 'ollama-llama32-fast',
+  label: 'Claude 3.5 Sonnet',
+  provider: 'ollama',
+  model: 'llama3.2:latest',
+  free: true,
+  category: 'text',
+},
+  {
     id: 'gemini-2.5-pro',
     label: 'Gemini 2.5 Pro',
     provider: 'gemini',
